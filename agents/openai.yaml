@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wi-Fi Speed Doctor"
+  short_description: "Find the Wi-Fi bottleneck, estimate gains, and apply safe optimizations"
+  default_prompt: "Use $wifi-speed-doctor to diagnose my Wi-Fi without changing any settings."
